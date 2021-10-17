@@ -1,0 +1,1 @@
+![?](./images/ConceptualDiagram.png "Conceptual class diagram")
