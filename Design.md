@@ -15,6 +15,6 @@
 # Implementation Class Diagram
 ![?](./images/ImplementationClassDiagram.png "Implementation Class Diagram")
 
-# Implementation Class Diagram
+# UI Design
 ![?](./images/GameStart.png "Initial window when game is launched")
 ![?](./images/GameBoard.png "Window that shows the GameBoard")
