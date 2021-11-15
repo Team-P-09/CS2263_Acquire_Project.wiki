@@ -1,1 +1,1 @@
-![Conceptual Class Diagram](C:\Users\natca\Pictures\AcquireClassDiagram.png "Conceptual class diagram")
+![Conceptual Class Diagram](/Pictures/AcquireClassDiagram.png "Conceptual class diagram")
