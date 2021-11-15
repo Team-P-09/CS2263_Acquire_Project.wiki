@@ -1,1 +1,1 @@
-[[/images/AcquireClassDiagram.png]]
+![?](./images/ConceptualDiagram.png "Conceptual Diagram")
