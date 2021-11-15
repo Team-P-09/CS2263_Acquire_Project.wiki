@@ -1,1 +1,1 @@
-![Conceptual Class Diagram](/images/AcquireClassDiagram.png)
+[[/images/AcquireClassDiagram.png]]
