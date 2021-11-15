@@ -46,8 +46,8 @@
 | UC.12                                             |                                                                                                                                                           |
 | Player decides to save game |                                                                                                                                                           |
 |                                                    | System saves GameState into a json file                                                              
-|                                                    | System lets user know that game has been saved                                                       |
+                                                       System lets user know that game has been saved                                                       |
 | UC.13                                              |                                                                                                                                                           |
 | Player decides to save game |                                                                                                                                                           |
-|                                                    | System loads the GameState into a Json file                                                          |
-|                                                    | System recalls saved Game and re-initializes it                                                      |
+|                                                    | System loads the GameState into a Json file                                                          
+                                                       System recalls saved Game and re-initializes it                                                      |
